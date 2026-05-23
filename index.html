@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="app">
+      <h1 class="app-title">Weather</h1>
+
+      <div class="search-bar">
+        <i class="fa-solid fa-magnifying-glass search-icon"></i>
+        <input
+          type="text"
+          id="city-input"
+          placeholder="Search city..."
+          autocomplete="off"
+        />
+        <button id="search-btn">Search</button>
+      </div>
+
+      <div id="error-msg" class="error hidden">
+        <i class="fa-solid fa-circle-exclamation"></i>
+        <span id="error-text">City not found. Please try again.</span>
+      </div>
+
+      <div id="weather-card" class="weather-card hidden">
+        <div class="card-top">
+          <div class="location">
+            <i class="fa-solid fa-location-dot"></i>
+            <span id="city-name">Lagos</span>
+            <span id="country-code">NG</span>
+          </div>
+          <p id="weather-date" class="date"></p>
+        </div>
+
+        <div class="card-main">
+          <img id="weather-icon" src="" alt="weather icon" />
+          <div class="temp-block">
+            <h2 id="temperature">--</h2>
+            <p id="weather-desc">--</p>
+          </div>
+        </div>
+
+        <div class="card-details">
+          <div class="detail">
+            <i class="fa-solid fa-droplet"></i>
+            <div>
+              <p class="detail-label">Humidity</p>
+              <p id="humidity" class="detail-value">--%</p>
+            </div>
+          </div>
+          <div class="detail">
+            <i class="fa-solid fa-wind"></i>
+            <div>
+              <p class="detail-label">Wind</p>
+              <p id="wind" class="detail-value">-- km/h</p>
+            </div>
+          </div>
+          <div class="detail">
+            <i class="fa-solid fa-temperature-half"></i>
+            <div>
+              <p class="detail-label">Feels like</p>
+              <p id="feels-like" class="detail-value">--°C</p>
+            </div>
+          </div>
+          <div class="detail">
+            <i class="fa-solid fa-eye"></i>
+            <div>
+              <p class="detail-label">Visibility</p>
+              <p id="visibility" class="detail-value">-- km</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="loading" class="loading hidden">
+        <div class="spinner"></div>
+        <p>Fetching weather...</p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
