@@ -76,8 +76,7 @@ async function fetchWeather(city) {
     }
 
     if (!response.ok) {
-      const errData = await response.json().catch(() => ({}));
-      showError(`Error ${response.status}: ${errData.message || "Unknown error"}`);
+      showError("Something went wrong. Please try again.");
       return;
     }
 
